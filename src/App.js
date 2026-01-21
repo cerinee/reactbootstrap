@@ -5,19 +5,13 @@ function App() {
     return (
         <>
             <div className="App">
-
-                {/* Navbar */}
                 <Navbar bg="dark" variant="dark">
                     <Container>
                         <Navbar.Brand>My First React App</Navbar.Brand>
                     </Container>
                 </Navbar>
-
-                {/* Heading */}
                 <Container className="mt-4">
                     <h1 className="text-center mb-4">Welcome to React Bootstrap</h1>
-
-                    {/* Cards */}
                     <Row>
                         <Col md={4}>
                             <Card>
